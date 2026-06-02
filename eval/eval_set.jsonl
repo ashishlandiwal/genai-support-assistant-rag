@@ -1,0 +1,18 @@
+{"question": "How do I reset my password?", "relevant_source": "account-and-security.md", "answer_keywords": ["reset", "60 minutes"]}
+{"question": "What payment methods do you accept?", "relevant_source": "billing.md", "answer_keywords": ["visa", "paypal"]}
+{"question": "How much storage does the Pro plan include?", "relevant_source": "plans-and-pricing.md", "answer_keywords": ["2 TB"]}
+{"question": "How long are deleted files kept before they are gone for good?", "relevant_source": "troubleshooting.md", "answer_keywords": ["30 days"]}
+{"question": "What is the API rate limit on the Business plan?", "relevant_source": "api.md", "answer_keywords": ["20,000"]}
+{"question": "Can I get a refund after subscribing?", "relevant_source": "billing.md", "answer_keywords": ["30", "refund"]}
+{"question": "How do I turn on two-factor authentication?", "relevant_source": "account-and-security.md", "answer_keywords": ["backup codes"]}
+{"question": "What happens if my payment fails?", "relevant_source": "billing.md", "answer_keywords": ["retry", "read-only"]}
+{"question": "Can I put a password on a share link?", "relevant_source": "file-sharing.md", "answer_keywords": ["password"]}
+{"question": "What encryption does Nimbus use for my files?", "relevant_source": "account-and-security.md", "answer_keywords": ["aes-256"]}
+{"question": "How do I upload a very large file through the API?", "relevant_source": "api.md", "answer_keywords": ["chunked"]}
+{"question": "My files are not syncing, what should I do?", "relevant_source": "troubleshooting.md", "answer_keywords": ["sync"]}
+{"question": "How much does the Business plan cost per user?", "relevant_source": "plans-and-pricing.md", "answer_keywords": ["$20"]}
+{"question": "How do I cancel my subscription?", "relevant_source": "billing.md", "answer_keywords": ["cancel"]}
+{"question": "Do shared folders use up my own storage quota?", "relevant_source": "file-sharing.md", "answer_keywords": ["owner"]}
+{"question": "What is the capital of France?", "relevant_source": null, "answer_keywords": []}
+{"question": "Can you give me a good pizza recipe?", "relevant_source": null, "answer_keywords": []}
+{"question": "Does Nimbus integrate with Salesforce CRM?", "relevant_source": null, "answer_keywords": []}

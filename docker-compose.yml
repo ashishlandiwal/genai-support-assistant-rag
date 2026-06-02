@@ -1,0 +1,12 @@
+services:
+  assistant:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      # Default offline backend needs no keys. To use OpenAI instead, set:
+      #   LLM_BACKEND: openai
+      #   OPENAI_API_KEY: ${OPENAI_API_KEY}
+      LLM_BACKEND: offline
+      EMBEDDINGS_BACKEND: tfidf
+    restart: unless-stopped

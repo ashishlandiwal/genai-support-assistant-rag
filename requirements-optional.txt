@@ -1,0 +1,6 @@
+# Optional "production" backends. Install what you need:
+#   pip install -r requirements-optional.txt
+faiss-cpu>=1.7          # fast ANN vector store (else NumPy fallback is used)
+sentence-transformers>=2.2  # semantic embeddings (else TF-IDF is used)
+openai>=1.0             # OpenAI LLM backend (set OPENAI_API_KEY + LLM_BACKEND=openai)
+requests>=2.31          # required by the Ollama backend

@@ -1,3 +1,7 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=170&section=header&text=GenAI%20Support%20Assistant&fontSize=40&fontColor=ffffff&animation=fadeIn&desc=RAG%20%2B%20Agentic%20AI%20%C2%B7%20LangChain%20%C2%B7%20FAISS%20%C2%B7%20Flask&descAlignY=72&descSize=16" width="100%"/>
+</div>
+
 # Nimbus Support Assistant — RAG + Agentic AI
 
 [![CI](https://github.com/ashishlandiwal/genai-support-assistant-rag/actions/workflows/ci.yml/badge.svg)](https://github.com/ashishlandiwal/genai-support-assistant-rag/actions/workflows/ci.yml)

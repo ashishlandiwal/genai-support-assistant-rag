@@ -1,0 +1,15 @@
+# One-click deploy to Render (free tier).
+# Steps: push to GitHub (done) -> https://render.com -> New -> Blueprint -> pick this repo -> Apply.
+# Render builds the Dockerfile, injects $PORT, and serves at https://<name>.onrender.com
+services:
+  - type: web
+    name: genai-support-assistant
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /health
+    envVars:
+      - key: LLM_BACKEND
+        value: offline
+      - key: EMBEDDINGS_BACKEND
+        value: tfidf

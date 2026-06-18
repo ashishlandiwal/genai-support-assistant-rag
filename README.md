@@ -22,6 +22,14 @@ scales up to OpenAI or a self-hosted Ollama model by flipping one environment va
 
 ---
 
+## 🖥️ Preview
+
+<p align="center"><a href="https://huggingface.co/spaces/ashishjangra284/genai-support-assistant-rag"><img src="https://img.shields.io/badge/%F0%9F%A4%97_Live_Demo-Try_it_now-22C55E?style=for-the-badge"/></a></p>
+
+<p align="center">
+  <img src="assets/preview.png" width="760" alt="RAG eval suite: 100% retrieval hit@4, grounding, escalation recall"/>
+</p>
+
 ## Why this project
 
 Most RAG demos answer *everything* — including questions the knowledge base can't support,
